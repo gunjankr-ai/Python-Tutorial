@@ -1,0 +1,10 @@
+college={"name":"IIIT",
+         "location":"hyderabad",
+         "rank":62,
+         "category":"autonomous"}
+print(college["name"])
+print(college["location"])
+print(college["rank"])
+print(college["category"])
+print(college.get("name"))
+print(college.keys())

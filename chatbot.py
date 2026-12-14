@@ -1,5 +1,5 @@
 from openai import OpenAI
-client = OpenAI(api_key="Add-your OpenAI-API-key-here")
+client = OpenAI(api_key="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")
 while True:
     q = input("You: ")
     if q.lower() in ["exit", "quit"]: break
