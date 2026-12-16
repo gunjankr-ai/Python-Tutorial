@@ -55,5 +55,5 @@ name[0] = "g"   # Error: 'str' object does not support item assignment
 print(name)"""
 
 name = "Gunjan"
-name = "g" + name[0:]  # Gunjan => gunjan
+name = "g" + name[0:]  # Gunjan => gGunjan
 print(name)
