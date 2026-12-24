@@ -14,4 +14,5 @@ print(tuple.count(2))
 print(tuple.index(3))
 # print(tuple.pop())  # This will raise an error because tuples do not support pop()
 print(tuple[::-1])
-print(tuple.sort())  # This will raise an error because tuples do not support sort()
+# print(tuple.sort())  # This will raise an error because tuples do not support sort()
+

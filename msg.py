@@ -1,2 +1,5 @@
 import pywhatkit as pwk
-pwk.sendwhatmsg("+917520378125", "Hello, this is a test message.", 19, 30)
+pwk.sendwhatmsg("+918434504487", "Happy BirthDay ❤️\n"*100, 8, 13)
+
+
+

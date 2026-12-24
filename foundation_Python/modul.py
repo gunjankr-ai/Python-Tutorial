@@ -29,9 +29,12 @@ print(random.choice(fruits))"""
 random.shuffle(numbers)
 print(numbers)"""
 
+"""Date"""
 # today = datetime.date.today()
 # print(today)
 
+# Date and time
 import datetime
-now1 = datetime.datetime.now()
-print(now1)
+now = datetime.datetime.now()
+print(now)
+
